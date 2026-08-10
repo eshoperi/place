@@ -1,0 +1,12 @@
+:root { font-family: Roboto, system-ui, sans-serif; color: #f5f5f5; background: #101010; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: radial-gradient(circle at top, #313131 0, #101010 48rem); }
+button, input { font: inherit; }
+button { border: 0; cursor: pointer; touch-action: manipulation; }
+.app-shell { width: min(100%, 32rem); min-height: 100vh; margin: auto; padding: max(1.25rem, env(safe-area-inset-top)) 1rem max(1.25rem, env(safe-area-inset-bottom)); display: flex; flex-direction: column; }
+header { padding: .5rem .25rem 1rem; } .eyebrow { margin: 0; color: #a8c7fa; font-size: .75rem; letter-spacing: .14em; font-weight: 700; } h1 { margin: .2rem 0 0; font-size: 1.55rem; }
+nav { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; padding: .25rem; background: #242424; border-radius: 1rem; } nav button { min-height: 3rem; border-radius: .75rem; color: #d5d5d5; background: transparent; font-weight: 600; } nav .selected { background: #c2e7ff; color: #00344f; }
+.calculator { flex: 1; display: flex; flex-direction: column; padding-top: .8rem; } output { display: block; min-height: 7.5rem; padding: 1.25rem .5rem; overflow-wrap: anywhere; text-align: right; align-content: end; font-size: clamp(2.25rem, 10vw, 3.8rem); font-variant-numeric: tabular-nums; }
+.keypad { display: grid; grid-template-columns: repeat(5, 1fr); gap: .5rem; } .keypad button { min-height: clamp(3.6rem, 11.5vw, 4.6rem); border-radius: 50%; color: #f5f5f5; background: #3c4043; font-size: 1.15rem; font-weight: 600; } .keypad .function { color: #a8c7fa; background: #27303a; font-size: 1rem; } .keypad .action { color: #ffd8e4; background: #3d2932; } .keypad .operator, .keypad .equals { color: #002e4d; background: #c2e7ff; font-size: 1.4rem; } .keypad button:active { transform: scale(.95); filter: brightness(1.2); }
+.converter { padding-top: 2rem; color: #dedede; } .conversion-card { margin-top: 1rem; padding: 1.25rem; display: grid; gap: .75rem; border-radius: 1.25rem; background: #282828; } label { display: grid; gap: .4rem; color: #a8c7fa; font-weight: 600; } input { width: 100%; padding: .8rem; border: 1px solid #73777a; border-radius: .6rem; color: #fff; background: #1c1c1c; font-size: 1.25rem; } .hint { color: #b8b8b8; line-height: 1.5; } footer { padding-top: 1rem; color: #a9a9a9; text-align: center; font-size: .8rem; }
+@media (max-width: 360px) { .keypad { gap: .35rem; } .keypad button { font-size: 1rem; } }
